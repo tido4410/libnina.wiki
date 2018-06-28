@@ -15,20 +15,20 @@ ldd ./lulesh2.0
 
 #+RESULTS:
 #+begin_example
-	linux-vdso.so.1 (0x00007ffcb916d000)
-	libnina.so => /home/schnorr/svn/gabriel/libnina/src/libnina.so (0x00007fba021de000)
-	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fba01e5f000)
-	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fba01b14000)
-	libgomp.so.1 => /usr/lib/x86_64-linux-gnu/libgomp.so.1 (0x00007fba018e5000)
-	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fba016ce000)
-	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fba014b0000)
-	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fba010fa000)
-	libcpufreq.so.0 => /usr/lib/libcpufreq.so.0 (0x00007fba00ef4000)
-	libpapi.so.5 => /usr/lib/x86_64-linux-gnu/libpapi.so.5 (0x00007fba00c9c000)
-	libconfig.so.9 => /usr/lib/x86_64-linux-gnu/libconfig.so.9 (0x00007fba00a90000)
-	/lib64/ld-linux-x86-64.so.2 (0x00007fba02601000)
-	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007fba0088c000)
-	libpfm.so.4 => /usr/lib/x86_64-linux-gnu/libpfm.so.4 (0x00007fba004e9000)
+linux-vdso.so.1 (0x00007ffcb916d000)
+libnina.so => /home/schnorr/svn/gabriel/libnina/src/libnina.so (0x00007fba021de000)
+libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fba01e5f000)
+libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fba01b14000)
+libgomp.so.1 => /usr/lib/x86_64-linux-gnu/libgomp.so.1 (0x00007fba018e5000)
+libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fba016ce000)
+libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fba014b0000)
+libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fba010fa000)
+libcpufreq.so.0 => /usr/lib/libcpufreq.so.0 (0x00007fba00ef4000)
+libpapi.so.5 => /usr/lib/x86_64-linux-gnu/libpapi.so.5 (0x00007fba00c9c000)
+libconfig.so.9 => /usr/lib/x86_64-linux-gnu/libconfig.so.9 (0x00007fba00a90000)
+/lib64/ld-linux-x86-64.so.2 (0x00007fba02601000)
+libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007fba0088c000)
+libpfm.so.4 => /usr/lib/x86_64-linux-gnu/libpfm.so.4 (0x00007fba004e9000)
 #+end_example
 
 ** Collection of HW counter
